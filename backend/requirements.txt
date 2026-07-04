@@ -1,0 +1,22 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+pydantic==2.9.2
+python-multipart==0.0.9
+
+# Document parsing
+pypdf==4.3.1
+python-docx==1.1.2
+
+# Embeddings + reranking (open-source, run locally on CPU)
+sentence-transformers==3.1.1
+
+# Keyword search for hybrid retrieval
+rank-bm25==0.2.2
+
+# Vector database client
+qdrant-client==1.11.3
+
+# Free LLM inference on open-weight models
+groq==0.11.0
+httpx==0.27.2

@@ -1,0 +1,5 @@
+[
+  {"question": "How many vacation days do employees get per year?", "ground_truth": "Full-time employees accrue 15 days of paid vacation per year, at a rate of 1.25 days per month."},
+  {"question": "How many days per week can employees work remotely?", "ground_truth": "Employees can work remotely up to 3 days per week, subject to manager approval."},
+  {"question": "What is the company's parental leave policy?", "ground_truth": "The provided documents do not contain any information about parental leave, so the assistant should say it doesn't have enough information rather than guessing."}
+]

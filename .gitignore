@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+qdrant_local_data/
+eval_results.csv
+.DS_Store
+venv/
+.venv/
